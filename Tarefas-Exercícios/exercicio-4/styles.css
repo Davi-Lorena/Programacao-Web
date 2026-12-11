@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Comme', sans-serif;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+
+    & h1 {
+        margin-top: 3rem;
+    }
+
+    & #area-pensamento {
+        border: 2px solid black;
+        border-radius: 1rem;
+        padding: 1.5rem;
+        display: flex;
+        gap: 2rem;
+
+        & :nth-child(2) {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+
+        & #pensamento {
+            display: flex;
+            gap: .25rem;
+            margin-bottom: 3rem;
+        }
+
+        }
+
+        & #adivinhacao div {
+            display: flex;
+            flex-direction: row;
+            gap: .15rem;
+        }
+    }
+
+    & #area-resultado {
+        text-align: center;
+        font-size: x-large;
+        padding-bottom: 1rem;
+    }
+    
+}

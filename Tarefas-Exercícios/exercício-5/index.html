@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <title>Carrinho árabe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comme:wght@200&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <main>
+        <h1>Carrinho de compras mágico</h1>
+
+        <section id="carrinho">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome">
+            <div>
+                <button id="add-btn">+</button>
+                <span id="qtd">1</span>
+                <button id="dec-btn">-</button>
+            </div>
+            <button id="insert-btn">Adicionar</button>
+        </section>
+
+        <section id="produtos">
+            <span>Meus Produtos</span>
+            <ul>
+            </ul>
+            <p>Total de Produtos: <span id="total">0</span></p>
+        </section>
+    </main>
+
+    <footer>
+        Feito com &hearts; por <a href="#">Minha página</a> 
+    </footer>
+    
+    <script src="./scripts.js"></script>
+</body>
+</html>

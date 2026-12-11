@@ -1,0 +1,802 @@
+[
+  {
+    "id": 51,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "The Rumbling",
+    "descricao": "Tema de Attack on Titan; explora a determinação, a tragédia da guerra e a inevitabilidade da destruição pelo destino.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/27/SiM_The_Rumbling.jpeg"
+  },
+  {
+    "id": 18,
+    "banda": "Slipknot",
+    "musica": "Psychosocial",
+    "descricao": "Critica a falsidade e o isolamento na sociedade moderna, expressando raiva contra o sistema e o desgaste psicológico.",
+    "baixista": "Paul Gray",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/d/d4/Slipknot_-_All_Hope_Is_Gone.jpg"
+  },
+  {
+    "id": 84,
+    "banda": "Maximum the hormone",
+    "musica": "What's up, people?!",
+    "descricao": "Tema de Death Note; expressa raiva frenética, caos social e indignação contra a corrupção do mundo.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/e/e4/Bu-ikikaesu.jpeg"
+  },
+  {
+    "id": 67,
+    "banda": "Linkin Park",
+    "musica": "In the End",
+    "descricao": "Reflete sobre o esforço investido em algo que no final das contas não deu certo, e a transitoriedade do tempo.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/2a/Linkin_Park_Hybrid_Theory_Album_Cover.org.jpg"
+  },
+  {
+    "id": 4,
+    "banda": "Avenged Sevenfold",
+    "musica": "A Little Piece of Heaven",
+    "descricao": "Uma narrativa sombria e macabra em estilo teatral sobre obsessão amorosa, assassinato, necrofilia e vingança além da morte.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/3/3a/Avenged_Sevenfold_-_Avenged_Sevenfold_cover.jpg"
+  },
+  {
+    "id": 35,
+    "banda": "Papa Roach",
+    "musica": "Last Resort",
+    "descricao": "Uma das canções mais famosas sobre ideação suicida, desespero e a busca por ajuda no limite do colapso emocional.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/9/91/Papa_Roach_Infest.png"
+  },
+  {
+    "id": 86,
+    "banda": "Maximum the hormone",
+    "musica": "F",
+    "descricao": "Música temática sobre o vilão Freeza de Dragon Ball Z, exaltando seu terror, poder devastador e exército.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/25/Yoshu_Fukushu.jpg"
+  },
+  {
+    "id": 22,
+    "banda": "Slipknot",
+    "musica": "Snuff",
+    "descricao": "Uma balada melancólica que expressa a dor do desgosto amoroso, a rejeição e o fechamento emocional para evitar novas dores.",
+    "baixista": "Paul Gray",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/d/d4/Slipknot_-_All_Hope_Is_Gone.jpg"
+  },
+  {
+    "id": 68,
+    "banda": "Linkin Park",
+    "musica": "Numb",
+    "descricao": "Aborda a pressão de corresponder às expectativas dos pais/sociedade e a decisão de se desligar emocionalmente.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/7/7a/MeteoraLP.jpg"
+  },
+  {
+    "id": 9,
+    "banda": "Avenged Sevenfold",
+    "musica": "The Stage",
+    "descricao": "Uma reflexão filosófica sobre a história da humanidade, autodestruição, inteligência artificial e a insignificância do homem no universo.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/0/0e/Avenged_Sevenfold_The_Stage.jpeg"
+  },
+  {
+    "id": 53,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "Killing Me",
+    "descricao": "Combina reggae e metal punk para descrever a frustração e o sofrimento caótico em um relacionamento tóxico.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/b/b5/SiM_SEEDS_cover.jpg"
+  },
+  {
+    "id": 36,
+    "banda": "Papa Roach",
+    "musica": "Scars",
+    "descricao": "Explora a tentativa exaustiva de ajudar alguém autodestrutivo até perceber que está se prejudicando no processo.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/a/a2/Papa_Roach_-_Getting_Away_with_Murder.jpg"
+  },
+  {
+    "id": 97,
+    "banda": "Maximum the hormone",
+    "musica": "Hawatari Niku Centi",
+    "descricao": "Tema do anime Chainsaw Man; descreve o terror do Homem-Motosserra, sangue, vísceras e ação sem limites.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/3/3d/Chainsaw_Man_soundtrack_cover.jpg"
+  },
+  {
+    "id": 19,
+    "banda": "Slipknot",
+    "musica": "Duality",
+    "descricao": "Aborda o alívio físico e mental necessário para lidar com dores de cabeça e crises existenciais insuportáveis.",
+    "baixista": "Paul Gray",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/3/3b/Slipknot_-_Vol._3_The_Subliminal_Verses.jpg"
+  },
+  {
+    "id": 72,
+    "banda": "Linkin Park",
+    "musica": "Breaking the Habit",
+    "descricao": "Foca na conscientização sobre vícios e comportamentos destrutivos, decidindo quebrar o ciclo de dor.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/7/7a/MeteoraLP.jpg"
+  },
+  {
+    "id": 2,
+    "banda": "Avenged Sevenfold",
+    "musica": "Nightmare",
+    "descricao": "Trata sobre estar preso em um pesadelo pessoal e encarar as consequências das próprias escolhas e demônios internos.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/1/13/Avenged_Sevenfold_Nightmare.jpg"
+  },
+  {
+    "id": 55,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "BLAH BLAH BLAH",
+    "descricao": "Uma crítica irônica a fofocas, críticas vazias e pessoas que falam demais sem somar nada de prático.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/4/4b/SiM_PANDORA.jpeg"
+  },
+  {
+    "id": 38,
+    "banda": "Papa Roach",
+    "musica": "Help",
+    "descricao": "Retrata abertamente a luta contra a ansiedade, a depressão e a dificuldade de admitir que precisa de socorro.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/1/1b/Papa_Roach_Crooked_Teeth.jpg"
+  },
+  {
+    "id": 85,
+    "banda": "Maximum the hormone",
+    "musica": "Zetsubou Billy",
+    "descricao": "Inspirada no anime Death Note, narra a perspectiva de julgar o mundo sob o ideal sombrio de justiça de Kira.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/e/e4/Bu-ikikaesu.jpeg"
+  },
+  {
+    "id": 24,
+    "banda": "Slipknot",
+    "musica": "People = Shit",
+    "descricao": "Uma explosão puramente agressiva de misantropia, refletindo a frustração e desgosto com a podridão da natureza humana.",
+    "baixista": "Paul Gray",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/c/c2/Iowa_%22Slipknot%22.jpg"
+  },
+  {
+    "id": 69,
+    "banda": "Linkin Park",
+    "musica": "Crawling",
+    "descricao": "Lida com a falta de autocontrole, os efeitos do vício e a sensação de desconforto dentro da própria pele.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/2a/Linkin_Park_Hybrid_Theory_Album_Cover.org.jpg"
+  },
+  {
+    "id": 6,
+    "banda": "Avenged Sevenfold",
+    "musica": "So Far Away",
+    "descricao": "Uma balada emocional escrita em homenagem ao falecido baterista da banda, The Rev, lidando com o luto e a saudade.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/1/13/Avenged_Sevenfold_Nightmare.jpg"
+  },
+  {
+    "id": 54,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "Under the Tree",
+    "descricao": "Encerramento de Attack on Titan; foca no ponto de vista de ansiedade, proteção aos amigos e sacrifício cruel.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/27/SiM_The_Rumbling.jpeg"
+  },
+  {
+    "id": 43,
+    "banda": "Papa Roach",
+    "musica": "Broken Home",
+    "descricao": "Relata os traumas e a dor de crescer em uma família desestruturada pelo divórcio e desentendimento dos pais.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/9/91/Papa_Roach_Infest.png"
+  },
+  {
+    "id": 93,
+    "banda": "Maximum the hormone",
+    "musica": "爪爪爪 (Tsume Tsume Tsume)",
+    "descricao": "Faixa frenética cheia de slaps de baixo que trata sobre brutalidade, afiar as garras e libertar o instinto animal.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/e/e4/Bu-ikikaesu.jpeg"
+  },
+  {
+    "id": 14,
+    "banda": "Avenged Sevenfold",
+    "musica": "Fiction",
+    "descricao": "Última música escrita por The Rev antes de falecer; uma despedida emocionante premonitória aos seus companheiros de banda.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/1/13/Avenged_Sevenfold_Nightmare.jpg"
+  },
+  {
+    "id": 29,
+    "banda": "Slipknot",
+    "musica": "Unsainted",
+    "descricao": "Aborda a busca por libertação pessoal, a recusa em ser tratado como um santo ou mártir e o combate à culpa.",
+    "baixista": "Alessandro Venturella",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/1/18/Slipknot_-_We_Are_Not_Your_Kind.png"
+  },
+  {
+    "id": 74,
+    "banda": "Linkin Park",
+    "musica": "Papercut",
+    "descricao": "Descreve a paranoia e a sensação constante de ter um 'eu' sombrio te observando por trás da mente.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/2a/Linkin_Park_Hybrid_Theory_Album_Cover.org.jpg"
+  },
+  {
+    "id": 52,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "RED",
+    "descricao": "Tema de Kengan Ashura; retrata a paixão pela luta, adrenalina, sede de sangue e instinto de sobrevivência.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/b/b5/SiM_SEEDS_cover.jpg"
+  },
+  {
+    "id": 39,
+    "banda": "Papa Roach",
+    "musica": "Between Angels and Insects",
+    "descricao": "Uma crítica ao consumismo moderno e ao materialismo que substitui valores humanos e gera vazio interior.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/9/91/Papa_Roach_Infest.png"
+  },
+  {
+    "id": 88,
+    "banda": "Maximum the hormone",
+    "musica": "Koi no Mega Lover",
+    "descricao": "Uma faixa divertida e agitada com elementos de funk/metal sobre paquera, festas e noites de verão.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/e/e4/Bu-ikikaesu.jpeg"
+  },
+  {
+    "id": 3,
+    "banda": "Avenged Sevenfold",
+    "musica": "Hail to the King",
+    "descricao": "Uma crítica à tirania, ambição de poder desmedida e como líderes opressores exigem submissão cega.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/b/be/Avenged_Sevenfold_Hail_to_the_King_cover.jpeg"
+  },
+  {
+    "id": 23,
+    "banda": "Slipknot",
+    "musica": "The Devil in I",
+    "descricao": "Fala sobre encarar os próprios impulsos sombrios e livrar-se da negatividade interna reprimida.",
+    "baixista": "Alessandro Venturella",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/8/86/Slipknot_-_.5_The_Gray_Chapter.png"
+  },
+  {
+    "id": 70,
+    "banda": "Linkin Park",
+    "musica": "One Step Closer",
+    "descricao": "Uma expressão explosiva de raiva sobre estar no limite da paciência por causa de provocações e controle alheio.",
+    "baixista": "Scott Koziol (Sessão no álbum)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/2a/Linkin_Park_Hybrid_Theory_Album_Cover.org.jpg"
+  },
+  {
+    "id": 58,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "Devil in Your Heart",
+    "descricao": "Uma canção curta e rápida sobre ceder às tentações egoístas e à malícia oculta no coração humano.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/2d/SiM_PLAYDEAD_album.jpg"
+  },
+  {
+    "id": 48,
+    "banda": "Papa Roach",
+    "musica": "Kill the Noise",
+    "descricao": "Trata do desejo de silenciar pensamentos negativos, sobrecarga de informações e ansiedade mental.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/5/52/Papa_Roach_Ego_Trip.jpg"
+  },
+  {
+    "id": 94,
+    "banda": "Maximum the hormone",
+    "musica": "A-L-I-E-N",
+    "descricao": "Uma música estruturalmente caótica que muda de gênero várias vezes, retratando o sentimento de ser um 'alienígena' no cotidiano.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/25/Yoshu_Fukushu.jpg"
+  },
+  {
+    "id": 16,
+    "banda": "Avenged Sevenfold",
+    "musica": "Nobody",
+    "descricao": "Explora o conceito de ego, a perda da identidade individual e o renascimento espiritual através de uma perspectiva existencialista.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/28/Avenged_Sevenfold_-_Life_Is_but_a_Dream....png"
+  },
+  {
+    "id": 20,
+    "banda": "Slipknot",
+    "musica": "Wait and Bleed",
+    "descricao": "Trata de um homem que acorda em um pesadelo interior e percebe a transição entre o sofrimento mental e a insanidade.",
+    "baixista": "Paul Gray",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/4/44/Slipknot_-_Slipknot2.jpg"
+  },
+  {
+    "id": 71,
+    "banda": "Linkin Park",
+    "musica": "Faint",
+    "descricao": "Retrata o medo de ser ignorado, esquecido e a urgência de ser ouvido por pessoas queridas.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/7/7a/MeteoraLP.jpg"
+  },
+  {
+    "id": 62,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "Make Me Dead!",
+    "descricao": "Uma canção energética com temática zumbi/terror que metaphoricamente fala sobre o esgotamento por excesso de trabalho.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/b/b5/SiM_SEEDS_cover.jpg"
+  },
+  {
+    "id": 42,
+    "banda": "Papa Roach",
+    "musica": "Born for Greatness",
+    "descricao": "Um hino motivacional focado em superar adversidades, ter autoconfiança e alcançar o próprio potencial.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/1/1b/Papa_Roach_Crooked_Teeth.jpg"
+  },
+  {
+    "id": 96,
+    "banda": "Maximum the hormone",
+    "musica": "Yoshu Fukushu",
+    "descricao": "Tema de vingança escolar e frustrações da juventude, transformadas em energia de libertação através do rock.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/25/Yoshu_Fukushu.jpg"
+  },
+  {
+    "id": 5,
+    "banda": "Avenged Sevenfold",
+    "musica": "Afterlife",
+    "descricao": "Aborda a história de alguém que morre antes da hora e tenta escapar do paraíso para retornar à Terra e ficar com quem ama.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/3/3a/Avenged_Sevenfold_-_Avenged_Sevenfold_cover.jpg"
+  },
+  {
+    "id": 27,
+    "banda": "Slipknot",
+    "musica": "Vermilion",
+    "descricao": "Explora a obsessão, a perseguição amorosa e a criação de uma ilusão irreal sobre uma pessoa amada.",
+    "baixista": "Paul Gray",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/3/3b/Slipknot_-_Vol._3_The_Subliminal_Verses.jpg"
+  },
+  {
+    "id": 78,
+    "banda": "Linkin Park",
+    "musica": "Heavy",
+    "descricao": "Aborda o peso de pensamentos obsessivos e como pequenos problemas parecem gigantescos quando acumulados.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/b/b2/Linkin_Park_One_More_Light_album_cover.jpg"
+  },
+  {
+    "id": 63,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "CROWS",
+    "descricao": "Inspirada em corvos, fala sobre viver à margem da sociedade, voando livre contra o preconceito da maioria.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/b/b5/SiM_SEEDS_cover.jpg"
+  },
+  {
+    "id": 37,
+    "banda": "Papa Roach",
+    "musica": "Getting Away with Murder",
+    "descricao": "Aborda a irresponsabilidade, a falta de prestação de contas pelas próprias ações nocivas e o vício em comportamentos ruins.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/a/a2/Papa_Roach_-_Getting_Away_with_Murder.jpg"
+  },
+  {
+    "id": 89,
+    "banda": "Maximum the hormone",
+    "musica": "Maximum the Hormone II",
+    "descricao": "Uma faixa autocritica e humorística que aborda a mudança corporal do vocalista Daisuke-han e a identidade da banda.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/25/Yoshu_Fukushu.jpg"
+  },
+  {
+    "id": 10,
+    "banda": "Avenged Sevenfold",
+    "musica": "Shepherd of Fire",
+    "descricao": "Explora a tentação, o livre-arbítrio e o papel da figura do diabo oferecendo poder em troca da alma.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/b/be/Avenged_Sevenfold_Hail_to_the_King_cover.jpeg"
+  },
+  {
+    "id": 34,
+    "banda": "Slipknot",
+    "musica": "Solway Firth",
+    "descricao": "Uma visão crua e violenta da saúde mental, dor crônica e a recusa em fingir que tudo está bem.",
+    "baixista": "Alessandro Venturella",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/1/18/Slipknot_-_We_Are_Not_Your_Kind.png"
+  },
+  {
+    "id": 75,
+    "banda": "Linkin Park",
+    "musica": "Somewhere I Belong",
+    "descricao": "A busca angustiante por pertencimento, cura interior e aceitação pessoal para superar a depressão.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/7/7a/MeteoraLP.jpg"
+  },
+  {
+    "id": 60,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "SAME SKY",
+    "descricao": "Aborda a conexão à distância entre pessoas sob o mesmo céu, apesar do isolamento e das barreiras.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/4/4b/SiM_PANDORA.jpeg"
+  },
+  {
+    "id": 45,
+    "banda": "Papa Roach",
+    "musica": "Face Everything and Rise (F.E.A.R.)",
+    "descricao": "Incentiva a enfrentar os medos de frente em vez de fugir deles, transformando o trauma em força.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/1/1e/Papa_Roach_FEAR.jpg"
+  },
+  {
+    "id": 91,
+    "banda": "Maximum the hormone",
+    "musica": "Buiik返せ!! (Buiiki Kaese!!)",
+    "descricao": "Uma crítica enérgica contra a imposição de regras sociais ridículas, usando metáforas absurdas.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/e/e4/Bu-ikikaesu.jpeg"
+  },
+  {
+    "id": 1,
+    "banda": "Avenged Sevenfold",
+    "musica": "City of Evil / Nightmare / Bat Country",
+    "descricao": "Baseada no livro 'Medo e Delírio em Las Vegas', a música explora temas de alucinações, perda de controle e excessos do estilo de vida acelerado.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/0/03/Avenged_Sevenfold_-_City_of_Evil_cover.jpg"
+  },
+  {
+    "id": 31,
+    "banda": "Slipknot",
+    "musica": "Dead Memories",
+    "descricao": "Fala sobre o processo de enterrar mágoas de relacionamentos passados e seguir em frente após anos de sofrimento.",
+    "baixista": "Paul Gray",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/d/d4/Slipknot_-_All_Hope_Is_Gone.jpg"
+  },
+  {
+    "id": 83,
+    "banda": "Linkin Park",
+    "musica": "Lost",
+    "descricao": "Lançada no projeto comemorativo de Meteora, fala sobre a sensação de estar desorientado pelas memórias dolorosas.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/7/7a/MeteoraLP.jpg"
+  },
+  {
+    "id": 56,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "EXISTENCE",
+    "descricao": "Questiona o propósito de existir e a busca por um lugar no mundo em meio à confusão e rejeição.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/b/b5/SiM_SEEDS_cover.jpg"
+  },
+  {
+    "id": 40,
+    "banda": "Papa Roach",
+    "musica": "She Loves Me Not",
+    "descricao": "Lida com as incertezas, rejeição e decadência de um relacionamento conturbado.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/f/f6/Papa_Roach_lovehatetragedy.jpg"
+  },
+  {
+    "id": 98,
+    "banda": "Maximum the hormone",
+    "musica": "Rokkinpo Goroshi",
+    "descricao": "Uma provocação contra ouvintes que se dizem fãs de rock, mas não conseguem aguentar a sonoridade pesada e de verdade.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/8/87/Rokkinpo_Goroshi.jpg"
+  },
+  {
+    "id": 12,
+    "banda": "Avenged Sevenfold",
+    "musica": "Buried Alive",
+    "descricao": "Descreve a sensação de claustrofobia emocional e desespero ao sentir que está sendo consumido por forças externas e depressão.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/1/13/Avenged_Sevenfold_Nightmare.jpg"
+  },
+  {
+    "id": 25,
+    "banda": "Slipknot",
+    "musica": "Spit It Out",
+    "descricao": "Ataque direto a críticos, rádios e pessoas falsas que tentaram desmerecer o início da carreira da banda.",
+    "baixista": "Paul Gray",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/4/44/Slipknot_-_Slipknot2.jpg"
+  },
+  {
+    "id": 73,
+    "banda": "Linkin Park",
+    "musica": "What I've Done",
+    "descricao": "Explora temas de remorso, desapego do passado, perdão e a busca por um recomeço limpo.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/7/76/Minutes_to_Midnight_cover.png"
+  },
+  {
+    "id": 61,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "Dance in the Dark",
+    "descricao": "Incentiva a aceitar a própria escuridão e celebrar os momentos difíceis como forma de libertação.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/b/b5/SiM_SEEDS_cover.jpg"
+  },
+  {
+    "id": 47,
+    "banda": "Papa Roach",
+    "musica": "To Be Loved",
+    "descricao": "Faixa enérgica sobre viver no limite, buscar adrenalina e encontrar alguém que aceite esse estilo de vida.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/c/c5/Papa_Roach_The_Paramour_Sessions.jpg"
+  },
+  {
+    "id": 87,
+    "banda": "Maximum the hormone",
+    "musica": "ChuChu Lovely MuniMuni MuraMura",
+    "descricao": "Aparenta ser uma música pop fofa, mas traz letras satíricas e sombrias usando trocadilhos em japonês.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/e/e4/Bu-ikikaesu.jpeg"
+  },
+  {
+    "id": 15,
+    "banda": "Avenged Sevenfold",
+    "musica": "Critical Acclaim",
+    "descricao": "Uma crítica contundente a críticos de poltrona e políticos que julgam sem vivenciar os sacrifícios alheios.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/3/3a/Avenged_Sevenfold_-_Avenged_Sevenfold_cover.jpg"
+  },
+  {
+    "id": 21,
+    "banda": "Slipknot",
+    "musica": "Before I Forget",
+    "descricao": "Um hino de autoafirmação e resistência para manter a própria identidade contra o julgamento e pressões externas.",
+    "baixista": "Paul Gray",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/3/3b/Slipknot_-_Vol._3_The_Subliminal_Verses.jpg"
+  },
+  {
+    "id": 80,
+    "banda": "Linkin Park",
+    "musica": "Leave Out All the Rest",
+    "descricao": "Reflete sobre o legado pós-morte e o desejo de ser lembrado pelos momentos bons e razões certas.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/7/76/Minutes_to_Midnight_cover.png"
+  },
+  {
+    "id": 66,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "Sad Song",
+    "descricao": "Expressa tristeza profunda e desesperança, utilizando arranjos pesados para canalizar sentimentos de melancolia.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/2d/SiM_PLAYDEAD_album.jpg"
+  },
+  {
+    "id": 41,
+    "banda": "Papa Roach",
+    "musica": "Lifeline",
+    "descricao": "Uma busca por esperança e direção no meio do caos, dor e incerteza sobre o futuro.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/d/da/Papa_Roach_Metamorphosis.jpg"
+  },
+  {
+    "id": 92,
+    "banda": "Maximum the hormone",
+    "musica": "Shimi",
+    "descricao": "Combina passagens melódicas e agressivas para abordar as 'manchas' mentais e arrependimentos de erros do passado.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/e/e4/Bu-ikikaesu.jpeg"
+  },
+  {
+    "id": 8,
+    "banda": "Avenged Sevenfold",
+    "musica": "Seize the Day",
+    "descricao": "Inspirada no conceito de 'carpe diem', foca na fragilidade da vida e na importância de valorizar as pessoas queridas antes que seja tarde.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/0/03/Avenged_Sevenfold_-_City_of_Evil_cover.jpg"
+  },
+  {
+    "id": 28,
+    "banda": "Slipknot",
+    "musica": "Vermilion Pt. 2",
+    "descricao": "A continuação de Vermilion em tom acústico, focada na negação, culpa e aceitação de que o amor obsessivo era fútil.",
+    "baixista": "Paul Gray",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/3/3b/Slipknot_-_Vol._3_The_Subliminal_Verses.jpg"
+  },
+  {
+    "id": 76,
+    "banda": "Linkin Park",
+    "musica": "Bleed It Out",
+    "descricao": "Uma faixa visceral sobre exaustão de processo criativo, frustração e libertação de dores acumuladas.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/7/76/Minutes_to_Midnight_cover.png"
+  },
+  {
+    "id": 59,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "Amy",
+    "descricao": "Uma homenagem cheia de saudades e lembranças de alguém que partiu, misturando elementos suaves e agressivos.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/4/4b/SiM_PANDORA.jpeg"
+  },
+  {
+    "id": 50,
+    "banda": "Papa Roach",
+    "musica": "Kick in the Teeth",
+    "descricao": "Uma resposta de resiliência contra as dificuldades da vida e pessoas que tentam te derrubar.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/1/14/Papa_Roach_Time_for_Annihilation.jpg"
+  },
+  {
+    "id": 100,
+    "banda": "Maximum the hormone",
+    "musica": "Kamigami no Uta",
+    "descricao": "Uma faixa experimental com cânticos e grooves pesados que zomba da adoração a falsos ídolos e deuses modernos.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/8/87/Rokkinpo_Goroshi.jpg"
+  },
+  {
+    "id": 11,
+    "banda": "Avenged Sevenfold",
+    "musica": "Beast and the Harlot",
+    "descricao": "Inspirada no Livro do Apocalipse, narra a queda da grande Babilônia e a corrupção moral da sociedade.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/0/03/Avenged_Sevenfold_-_City_of_Evil_cover.jpg"
+  },
+  {
+    "id": 26,
+    "banda": "Slipknot",
+    "musica": "Left Behind",
+    "descricao": "Relata os tempos difíceis de sem-teto do vocalista Corey Taylor e a sensação de esquecimento e solidão.",
+    "baixista": "Paul Gray",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/c/c2/Iowa_%22Slipknot%22.jpg"
+  },
+  {
+    "id": 79,
+    "banda": "Linkin Park",
+    "musica": "Castle of Glass",
+    "descricao": "Usa a metáfora de uma peça insignificante em um 'castelo de vidro' para explorar vulnerabilidade e utilidade no mundo.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/22/Linkin_Park_-_Living_Things.jpg"
+  },
+  {
+    "id": 64,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "WHO'S NEXT",
+    "descricao": "Desafio direto à competição e à cena musical, questionando quem será o próximo a tentar derrubá-los.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/4/4b/SiM_PANDORA.jpeg"
+  },
+  {
+    "id": 44,
+    "banda": "Papa Roach",
+    "musica": "Hollywood Whore",
+    "descricao": "Crítica à superficialidade, ganância e exploração da fama no estilo de vida de Hollywood.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/d/da/Papa_Roach_Metamorphosis.jpg"
+  },
+  {
+    "id": 90,
+    "banda": "Maximum the hormone",
+    "musica": "Hawaiian Poppo",
+    "descricao": "Combina sonoridades havaianas com momentos de thrash metal e vocais guturais cômicos.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/e/e4/Bu-ikikaesu.jpeg"
+  },
+  {
+    "id": 17,
+    "banda": "Avenged Sevenfold",
+    "musica": "Dear God",
+    "descricao": "Uma canção de estilo country-rock que expressa a solidão da estrada e a preocupação com a segurança de quem ficou em casa.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/3/3a/Avenged_Sevenfold_-_Avenged_Sevenfold_cover.jpg"
+  },
+  {
+    "id": 30,
+    "banda": "Slipknot",
+    "musica": "Sulfur",
+    "descricao": "Reflete sobre a dualidade entre se conformar com a rotina destruidora ou quebrar o ciclo com raiva e dor.",
+    "baixista": "Paul Gray",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/d/d4/Slipknot_-_All_Hope_Is_Gone.jpg"
+  },
+  {
+    "id": 81,
+    "banda": "Linkin Park",
+    "musica": "Given Up",
+    "descricao": "Uma demonstração de sufoco emocional absoluto e a sensação de ter esgotado todas as forças de resistência.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/7/76/Minutes_to_Midnight_cover.png"
+  },
+  {
+    "id": 57,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "KiLLiNG ME",
+    "descricao": "Explora sentimentos angustiantes de traição e a sensação de decadência física e mental constante.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/b/b5/SiM_SEEDS_cover.jpg"
+  },
+  {
+    "id": 49,
+    "banda": "Papa Roach",
+    "musica": "No Apologies",
+    "descricao": "Fala sobre perdão, reconciliação e deixar o orgulho de lado para curar feridas antigas.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/5/52/Papa_Roach_Ego_Trip.jpg"
+  },
+  {
+    "id": 95,
+    "banda": "Maximum the hormone",
+    "musica": "Benjo Sandal Dance",
+    "descricao": "Celebra com bom humor o uso de 'sandálias de banheiro' japonesas como um estilo de vida punk autêntico.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/25/Yoshu_Fukushu.jpg"
+  },
+  {
+    "id": 13,
+    "banda": "Avenged Sevenfold",
+    "musica": "Welcome to the Family",
+    "descricao": "Lida com o colapso mental, trauma e como a dor é uma experiência universal que une todas as pessoas.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/1/13/Avenged_Sevenfold_Nightmare.jpg"
+  },
+  {
+    "id": 33,
+    "banda": "Slipknot",
+    "musica": "The Heretic Anthem",
+    "descricao": "Uma afronta à indústria da música comercial, reafirmando que a banda não vai se vender por dinheiro.",
+    "baixista": "Paul Gray",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/c/c2/Iowa_%22Slipknot%22.jpg"
+  },
+  {
+    "id": 77,
+    "banda": "Linkin Park",
+    "musica": "Shadow of the Day",
+    "descricao": "Uma balada suave sobre aceitação do fim, despedidas e a inevitabilidade de deixar ir.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/7/76/Minutes_to_Midnight_cover.png"
+  },
+  {
+    "id": 65,
+    "banda": "SiM (Silence iz Mine)",
+    "musica": "DO THE DANCE",
+    "descricao": "Música focada na energia das apresentações ao vivo, incitando o público a esquecer os problemas e dançar no mosh pit.",
+    "baixista": "SIN",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/2/2d/SiM_PLAYDEAD_album.jpg"
+  },
+  {
+    "id": 46,
+    "banda": "Papa Roach",
+    "musica": "Forever",
+    "descricao": "Uma música romântica e nostálgica sobre a permanência dos sentimentos mesmo após o fim de um relacionamento.",
+    "baixista": "Tobin Esperance",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/c/c5/Papa_Roach_The_Paramour_Sessions.jpg"
+  },
+  {
+    "id": 99,
+    "banda": "Maximum the hormone",
+    "musica": "Bikini Sports Ponchin",
+    "descricao": "Uma sátira bem-humorada sobre a obsessão da mídia com imagens apelativas e a cultura pop de massas.",
+    "baixista": "Ue-chan (Futoshi Uehara)",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/e/e4/Bu-ikikaesu.jpeg"
+  },
+  {
+    "id": 7,
+    "banda": "Avenged Sevenfold",
+    "musica": "Unholy Confessions",
+    "descricao": "Fala sobre a dor da traição, mentiras em um relacionamento e o peso de guardar segredos destrutivos.",
+    "baixista": "Johnny Christ",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/e/e6/Avenged_Sevenfold_Waking_the_Fallen.jpg"
+  },
+  {
+    "id": 32,
+    "banda": "Slipknot",
+    "musica": "Surfacing",
+    "descricao": "O 'hino da rejeição', expressando total rebeldia contra as expectativas da sociedade e orgulho da individualidade.",
+    "baixista": "Paul Gray",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/4/44/Slipknot_-_Slipknot2.jpg"
+  },
+  {
+    "id": 82,
+    "banda": "Linkin Park",
+    "musica": "Waiting for the End",
+    "descricao": "Trata de encarar o fim de algo marcante com serenidade, juntando os cacos para poder recomeçar.",
+    "baixista": "Dave \"Phoenix\" Farrell",
+    "imagem_album": "https://upload.wikimedia.org/wikipedia/en/7/75/A_Thousand_Suns_cover.jpg"
+  }
+]

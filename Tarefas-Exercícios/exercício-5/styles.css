@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Comme', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+button {
+   cursor: pointer;
+   transition: opacity 400ms ease;
+
+   &:hover {
+        opacity: 0.7;
+   }
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    & h1 {
+        padding: 2rem;
+        border-top: 5px solid rgb(238, 235, 235);
+    }
+
+    & section {
+        display: flex;
+        flex-direction: column;
+        border: 1.5px solid black;
+        border-radius: 1rem;
+        padding-block: 1.5rem;
+    }
+
+    & #carrinho {
+        gap: 1.5rem;
+        align-items: center;
+
+        & input {
+            border-radius: 2rem;
+            border: 2px solid black;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        & div {  
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+
+            & button {
+                padding: 1.25rem 2rem;
+                border-radius: .5rem;
+                border: 2px solid black;
+                color: white;
+                font-size: 1.25rem;
+            } 
+
+            & #add-btn {
+                background-color: green;
+            }
+
+            & #dec-btn {
+                background-color: red;
+            }
+        }
+
+        & #insert-btn {
+            background-color: cadetblue;
+            padding: .15rem 3.5rem;
+            border-radius: 2.5rem;
+            border: 1px solid black;
+            color: white;
+        }
+    }
+
+    & #produtos {
+        gap: 1.5rem;
+
+        & span, p {
+            text-align: center;
+        }
+        & ul {
+            display: flex;
+            flex-direction: column;
+            gap: .75rem;
+
+            & li {
+                display: flex;
+                justify-content: space-around;
+                gap: 5rem;
+                
+                & p {
+                    text-wrap: wrap;
+                    width: 60%;
+                    text-align: start;
+                }
+
+                & button {
+                    background-color: cadetblue;
+                    color: white;
+                    padding-inline: .75rem;
+                    border-radius: 2rem;
+                    border: 1px solid black;
+                }
+            }
+        }
+    }
+}
